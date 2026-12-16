@@ -14,11 +14,11 @@ and sensor fusion (GNSS+IMU) for autonomous driving applications in C++.
 
 ## 🔧 Tech Stack
 
-**Languages:** C++, Python, C, MATLAB, SQL, Bash
-**Positioning:** GNSS (GPS, Galileo, BeiDou), RTK, PPP, IMU, Kalman filter, RTCM, CNAV
-**Embedded:** Raspberry Pi, ESP32, STM32, Arduino, USRP (SDR)
-**DevOps & Tools:** Linux, Git, Docker, Kubernetes, Jenkins CI/CD, GNU Radio
-**Data & AI:** NumPy, SciPy, Pandas, TensorFlow, PyTorch, Spark, GCP
+- **Languages:** C++, Python, C, MATLAB, SQL, Bash
+- **Positioning:** GNSS (GPS, Galileo, BeiDou), RTK, PPP, IMU, Kalman filter, RTCM, CNAV
+- **Embedded:** Raspberry Pi, ESP32, STM32, Arduino, USRP (SDR)
+- **DevOps & Tools:** Linux, Git, Docker, Kubernetes, Jenkins CI/CD, GNU Radio
+- **Data & AI:** NumPy, SciPy, Pandas, TensorFlow, PyTorch, Spark, GCP
 
 ## 📌 Featured Projects
 
